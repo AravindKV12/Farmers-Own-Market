@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production build output
+client/dist/
+
+# Local SQLite database & uploaded test images (auto-created on server start)
+server/database.db
+server/database.db-shm
+server/database.db-wal
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
